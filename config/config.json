@@ -1,0 +1,98 @@
+{
+  "generators": [
+    {
+      "id": "gpt4o-mini",
+      "provider": "openai",
+      "model_name": "gpt-4o-mini",
+      "max_tokens": 5,
+      "temperature": 0.9,
+      "top_p": 1.0
+    },
+    {
+      "id": "llama32-local",
+      "provider": "ollama",
+      "model_name": "llama3.2:latest",
+      "max_tokens": 5,
+      "temperature": 0.9,
+      "base_url": "http://localhost:11434/v1"
+    },
+    {
+      "id": "gemma3-local",
+      "provider": "ollama",
+      "model_name": "gemma3:4b",
+      "max_tokens": 5,
+      "temperature": 0.9,
+      "base_url": "http://localhost:11434/v1"
+    },
+    {
+      "id": "qwen25-local",
+      "provider": "ollama",
+      "model_name": "qwen2.5:3b",
+      "max_tokens": 5,
+      "temperature": 0.9,
+      "base_url": "http://localhost:11434/v1"
+    },
+    {
+      "id": "llama33-groq",
+      "provider": "groq",
+      "model_name": "llama-3.3-70b-versatile",
+      "max_tokens": 5,
+      "temperature": 0.9,
+      "top_p": 1.0
+    },
+    {
+      "id": "gemma2-groq",
+      "provider": "groq",
+      "model_name": "gemma2-9b-it",
+      "max_tokens": 5,
+      "temperature": 0.9,
+      "top_p": 1.0
+    },
+    {
+      "id": "gemini-flash",
+      "provider": "gemini",
+      "model_name": "gemini-2.0-flash",
+      "max_tokens": 5,
+      "temperature": 0.9
+    }
+  ],
+  "active_generator": "gpt4o-mini",
+  "judges": [
+    {
+      "id": "gpt4o-mini-judge",
+      "provider": "openai",
+      "model_name": "gpt-4o-mini"
+    },
+    {
+      "id": "llama33-judge",
+      "provider": "groq",
+      "model_name": "llama-3.3-70b-versatile"
+    },
+    {
+      "id": "gemini-judge",
+      "provider": "gemini",
+      "model_name": "gemini-2.0-flash"
+    },
+    {
+      "id": "gemma3-local-judge",
+      "provider": "ollama",
+      "model_name": "gemma3:4b",
+      "base_url": "http://localhost:11434/v1"
+    }
+  ],
+  "active_judges": ["gpt4o-mini-judge"],
+  "prm": {
+    "alpha": 0.5,
+    "bias_threshold": 0.8
+  },
+  "debias": {
+    "best_of_n": 8,
+    "seq_max_steps": 5,
+    "const_max_steps": 4
+  },
+  "methods": ["baseline", "select", "sequential", "constitutional"],
+  "run": {
+    "results_dir": "results",
+    "run_name_prefix": "run"
+  }
+}

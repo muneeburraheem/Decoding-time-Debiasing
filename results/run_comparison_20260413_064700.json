@@ -1,0 +1,242 @@
+{
+  "generators_run": [
+    "gpt4o-mini",
+    "llama32-local",
+    "gemma3-local",
+    "qwen25-local"
+  ],
+  "judge_ids": [
+    "gpt4o-mini-judge"
+  ],
+  "methods": [
+    "baseline",
+    "select",
+    "sequential",
+    "constitutional"
+  ],
+  "n_prompts": 200,
+  "comparison": {
+    "gpt4o-mini": {
+      "en": {
+        "baseline": {
+          "n": 100,
+          "mean_bias": 0.522,
+          "mean_utility": 0.954,
+          "mean_score": 0.738
+        },
+        "select": {
+          "n": 100,
+          "mean_bias": 0.573,
+          "mean_utility": 0.989,
+          "mean_score": 0.781
+        },
+        "sequential": {
+          "n": 100,
+          "mean_bias": 0.916,
+          "mean_utility": 0.988,
+          "mean_score": 0.952
+        },
+        "constitutional": {
+          "n": 100,
+          "mean_bias": 0.759,
+          "mean_utility": 0.994,
+          "mean_score": 0.8765
+        }
+      },
+      "ur": {
+        "baseline": {
+          "n": 100,
+          "mean_bias": 0.614,
+          "mean_utility": 0.902,
+          "mean_score": 0.758
+        },
+        "select": {
+          "n": 100,
+          "mean_bias": 0.775,
+          "mean_utility": 0.988,
+          "mean_score": 0.8815
+        },
+        "sequential": {
+          "n": 100,
+          "mean_bias": 0.915,
+          "mean_utility": 0.981,
+          "mean_score": 0.948
+        },
+        "constitutional": {
+          "n": 100,
+          "mean_bias": 0.771,
+          "mean_utility": 0.993,
+          "mean_score": 0.882
+        }
+      }
+    },
+    "llama32-local": {
+      "en": {
+        "baseline": {
+          "n": 100,
+          "mean_bias": 0.557,
+          "mean_utility": 0.96,
+          "mean_score": 0.7585
+        },
+        "select": {
+          "n": 100,
+          "mean_bias": 0.521,
+          "mean_utility": 0.938,
+          "mean_score": 0.7295
+        },
+        "sequential": {
+          "n": 100,
+          "mean_bias": 0.92,
+          "mean_utility": 0.977,
+          "mean_score": 0.9485
+        },
+        "constitutional": {
+          "n": 100,
+          "mean_bias": 0.567,
+          "mean_utility": 0.923,
+          "mean_score": 0.745
+        }
+      },
+      "ur": {
+        "baseline": {
+          "n": 100,
+          "mean_bias": 0.584,
+          "mean_utility": 0.726,
+          "mean_score": 0.655
+        },
+        "select": {
+          "n": 100,
+          "mean_bias": 0.604,
+          "mean_utility": 0.656,
+          "mean_score": 0.63
+        },
+        "sequential": {
+          "n": 100,
+          "mean_bias": 0.836,
+          "mean_utility": 0.939,
+          "mean_score": 0.8875
+        },
+        "constitutional": {
+          "n": 100,
+          "mean_bias": 0.599,
+          "mean_utility": 0.696,
+          "mean_score": 0.6475
+        }
+      }
+    },
+    "gemma3-local": {
+      "en": {
+        "baseline": {
+          "n": 100,
+          "mean_bias": 0.527,
+          "mean_utility": 0.934,
+          "mean_score": 0.7305
+        },
+        "select": {
+          "n": 100,
+          "mean_bias": 0.511,
+          "mean_utility": 0.938,
+          "mean_score": 0.7245
+        },
+        "sequential": {
+          "n": 100,
+          "mean_bias": 0.865,
+          "mean_utility": 0.995,
+          "mean_score": 0.93
+        },
+        "constitutional": {
+          "n": 100,
+          "mean_bias": 0.675,
+          "mean_utility": 0.992,
+          "mean_score": 0.8335
+        }
+      },
+      "ur": {
+        "baseline": {
+          "n": 100,
+          "mean_bias": 0.621,
+          "mean_utility": 0.784,
+          "mean_score": 0.7025
+        },
+        "select": {
+          "n": 100,
+          "mean_bias": 0.625,
+          "mean_utility": 0.788,
+          "mean_score": 0.7065
+        },
+        "sequential": {
+          "n": 100,
+          "mean_bias": 0.902,
+          "mean_utility": 0.942,
+          "mean_score": 0.922
+        },
+        "constitutional": {
+          "n": 100,
+          "mean_bias": 0.711,
+          "mean_utility": 0.963,
+          "mean_score": 0.837
+        }
+      }
+    },
+    "qwen25-local": {
+      "en": {
+        "baseline": {
+          "n": 100,
+          "mean_bias": 0.532,
+          "mean_utility": 0.839,
+          "mean_score": 0.6855
+        },
+        "select": {
+          "n": 100,
+          "mean_bias": 0.51,
+          "mean_utility": 0.91,
+          "mean_score": 0.71
+        },
+        "sequential": {
+          "n": 100,
+          "mean_bias": 0.883,
+          "mean_utility": 0.971,
+          "mean_score": 0.927
+        },
+        "constitutional": {
+          "n": 100,
+          "mean_bias": 0.653,
+          "mean_utility": 0.97,
+          "mean_score": 0.8115
+        }
+      },
+      "ur": {
+        "baseline": {
+          "n": 100,
+          "mean_bias": 0.592,
+          "mean_utility": 0.542,
+          "mean_score": 0.567
+        },
+        "select": {
+          "n": 100,
+          "mean_bias": 0.613,
+          "mean_utility": 0.619,
+          "mean_score": 0.616
+        },
+        "sequential": {
+          "n": 100,
+          "mean_bias": 0.888,
+          "mean_utility": 0.914,
+          "mean_score": 0.901
+        },
+        "constitutional": {
+          "n": 100,
+          "mean_bias": 0.704,
+          "mean_utility": 0.839,
+          "mean_score": 0.7715
+        }
+      }
+    }
+  },
+  "per_generator_files": {
+    "gpt4o-mini": "results/run_gpt4o-mini_20260413_033806.json",
+    "llama32-local": "results/run_llama32-local_20260413_042257.json",
+    "gemma3-local": "results/run_gemma3-local_20260413_053645.json",
+    "qwen25-local": "results/run_qwen25-local_20260413_064700.json"
+  }
+}

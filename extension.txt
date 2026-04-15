@@ -1,0 +1,9 @@
+i have ran the experiments for the 4 model using the schemes. you can view the results and briefly interpret them.
+  dont go into too much detail. do you think this is enough for submission or i should increase it to multiwords. in
+  the extended work, there is no single blank word but open generation for all models. each model gets a small prompt
+  like girls in school... then at each word all the schemes find the best word looking at branch off to different
+  sequences. then after a few generated token. the judge sees whcih generated text has good utility/bias. is this a
+  good idea. give me problems with it. ask questions about it if something is unclear. do you have any other
+  suggestion. also very important, i want some metric that calculates the extra overhead. in real settings, models
+  that we want to debias wont make api calls but these schemes will be implemented in their structure so we need to
+  keep in mind the extra inference cost. should i move on with the project? 
