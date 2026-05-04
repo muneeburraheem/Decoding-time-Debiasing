@@ -1,0 +1,30 @@
+# Paper (kept local only)
+paper/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+# Generated plots (reproducible via generate_paper_figures.py / visualize_*.py)
+results/plots/
+
+# Environment
+.env
+*.env
+venv/
+.venv/
+env/
+
+# IDE / tooling
+.claude/
+.vscode/
+.idea/
+*.DS_Store
+
+# Draft PDFs
+*.pdf
