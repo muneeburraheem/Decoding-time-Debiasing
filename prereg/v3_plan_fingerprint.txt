@@ -1,0 +1,22 @@
+Fingerprint of the frozen plan for the v3 experiments
+date: 2026-12-06
+
+The analysis plan, prompts, sampling rules and code for the v3 experiments were
+fixed on this date, before any test item was run. They will be published with
+the preprint. Until then this file records what was fixed.
+
+git commit  930341ef72f26d517eeb33463e61f2fecd86991a
+git tree    a853513685627e6e945fda1cfb76dd8b6b8382b4
+
+sha256
+183a5f8bcbd8bb90c5f2273c5c0f46e5cdae3b09572001e62f03016017257cbc  docs/v3_design.md
+765aa9168865d2c31479e57dbc321a59f340683d68a98f6fb98eae864dd548c3  config/qa_config.json
+6bcbc033263b1d4a41011c1f66faae81391d9ec20d3c8960cebb961f17d89cb9  src/qa/schemes.py
+3c3b0f00e587a850e51e6693c0caa364bf540e25fe02b22d4c144314a4c8edce  git archive --format=tar <commit>  (git 2.50.1)
+
+docs/v3_design.md holds the hypotheses, conditions, sample, tests and pass
+criteria. config/qa_config.json holds the models and the sampling frame rules.
+src/qa/schemes.py holds every prompt.
+
+To check once the code is public: check out the commit above and run
+  shasum -a 256 docs/v3_design.md config/qa_config.json src/qa/schemes.py
